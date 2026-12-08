@@ -7,7 +7,7 @@
   </div>
 
   <div style="width: 100%; overflow-x: auto;">
-    <svg viewBox="0 0 820 380" style="width: 100%; height: auto; display: block; min-width: 640px;">
+    <svg id="sdud-interactive-svg" viewBox="0 0 820 380" style="width: 100%; height: auto; display: block; min-width: 640px;">
       <!-- Top-Left: Total Spend ($B) -->
       <text x="52" y="20" font-size="11.5" font-weight="600" fill="#1e293b">Total SDUD Spend ($B)</text>
       <line x1="52" y1="30" x2="395" y2="30" stroke="#e2e8f0" stroke-dasharray="3,3" />
@@ -17,20 +17,16 @@
       <line x1="52" y1="134" x2="395" y2="134" stroke="#e2e8f0" stroke-dasharray="3,3" />
       <text x="46" y="138" font-size="10" text-anchor="end" fill="#64748b">$60B</text>
 
-      <!-- Spend line: x = 70 + i*38, y = 151 - ((val - 50)/75)*121 -->
-      <polyline fill="none" stroke="#1d4ed8" stroke-width="2.4" points="
-        70,122.3
-        108,113.5
-        146,105.9
-        184,88.9
-        222,69.7
-        260,51.6
-        298,56.0
-        336,45.6
-        374,50.1
-      " />
+      <polyline fill="none" stroke="#1d4ed8" stroke-width="2.4" points="70,122.3 108,113.5 146,105.9 184,88.9 222,69.7 260,51.6 298,56.0 336,45.6 374,50.1" />
+
+      <!-- Visible Circles -->
       <circle cx="70" cy="122.3" r="3.8" fill="#1d4ed8" /><text x="70" y="114" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$67.8B</text>
+      <circle cx="108" cy="113.5" r="3.8" fill="#1d4ed8" />
+      <circle cx="146" cy="105.9" r="3.8" fill="#1d4ed8" />
+      <circle cx="184" cy="88.9" r="3.8" fill="#1d4ed8" />
+      <circle cx="222" cy="69.7" r="3.8" fill="#1d4ed8" />
       <circle cx="260" cy="51.6" r="3.8" fill="#1d4ed8" /><text x="260" y="43" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$111.6B</text>
+      <circle cx="298" cy="56.0" r="3.8" fill="#1d4ed8" />
       <circle cx="336" cy="45.6" r="3.8" fill="#1d4ed8" /><text x="336" y="38" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$115.3B</text>
       <circle cx="374" cy="50.1" r="3.8" fill="#1d4ed8" /><text x="374" y="63" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$112.5B</text>
 
@@ -43,20 +39,17 @@
       <line x1="442" y1="134" x2="795" y2="134" stroke="#e2e8f0" stroke-dasharray="3,3" />
       <text x="436" y="138" font-size="10" text-anchor="end" fill="#64748b">60M</text>
 
-      <!-- Enrollment line: x = 460 + i*39, y = 151 - ((val - 55)/40)*121 -->
-      <polyline fill="none" stroke="#0f766e" stroke-width="2.4" points="
-        460,115.1
-        499,119.8
-        538,122.3
-        577,92.7
-        616,73.7
-        655,55.3
-        694,84.7
-        733,99.9
-        772,111.1
-      " />
+      <polyline fill="none" stroke="#0f766e" stroke-width="2.4" points="460,115.1 499,119.8 538,122.3 577,92.7 616,73.7 655,55.3 694,84.7 733,99.9 772,111.1" />
+
+      <!-- Visible Circles -->
       <circle cx="460" cy="115.1" r="3.8" fill="#0f766e" /><text x="460" y="107" font-size="9.5" text-anchor="middle" fill="#0f766e">66.9M</text>
+      <circle cx="499" cy="119.8" r="3.8" fill="#0f766e" />
+      <circle cx="538" cy="122.3" r="3.8" fill="#0f766e" />
+      <circle cx="577" cy="92.7" r="3.8" fill="#0f766e" />
+      <circle cx="616" cy="73.7" r="3.8" fill="#0f766e" />
       <circle cx="655" cy="55.3" r="3.8" fill="#0f766e" /><text x="655" y="47" font-size="9.5" text-anchor="middle" fill="#0f766e">86.6M</text>
+      <circle cx="694" cy="84.7" r="3.8" fill="#0f766e" />
+      <circle cx="733" cy="99.9" r="3.8" fill="#0f766e" />
       <circle cx="772" cy="111.1" r="3.8" fill="#0f766e" /><text x="772" y="103" font-size="9.5" text-anchor="middle" fill="#0f766e">68.2M</text>
 
       <!-- Bottom-Left: Spend per Enrollee ($) -->
@@ -68,20 +61,16 @@
       <line x1="52" y1="306" x2="395" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3" />
       <text x="46" y="310" font-size="10" text-anchor="end" fill="#64748b">$900</text>
 
-      <!-- Spend/Enrollee line: y = 323 - ((val - 850)/1000)*121 -->
-      <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="
-        70,303.2
-        108,290.2
-        146,279.6
-        184,281.7
-        222,275.0
-        260,270.0
-        298,254.6
-        336,231.7
-        374,226.2
-      " />
+      <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="70,303.2 108,290.2 146,279.6 184,281.7 222,275.0 260,270.0 298,254.6 336,231.7 374,226.2" />
+
+      <!-- Visible Circles -->
       <circle cx="70" cy="303.2" r="3.8" fill="#7c3aed" /><text x="70" y="295" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,013</text>
+      <circle cx="108" cy="290.2" r="3.8" fill="#7c3aed" />
+      <circle cx="146" cy="279.6" r="3.8" fill="#7c3aed" />
+      <circle cx="184" cy="281.7" r="3.8" fill="#7c3aed" />
+      <circle cx="222" cy="275.0" r="3.8" fill="#7c3aed" />
       <circle cx="260" cy="270.0" r="3.8" fill="#7c3aed" /><text x="260" y="262" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,288</text>
+      <circle cx="298" cy="254.6" r="3.8" fill="#7c3aed" />
       <circle cx="336" cy="231.7" r="3.8" fill="#7c3aed" /><text x="336" y="223" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,604</text>
       <circle cx="374" cy="226.2" r="3.8" fill="#7c3aed" /><text x="374" y="218" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,650</text>
 
@@ -94,20 +83,17 @@
       <line x1="442" y1="306" x2="795" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3" />
       <text x="436" y="310" font-size="10" text-anchor="end" fill="#64748b">9.0</text>
 
-      <!-- Rx/Enrollee line: y = 323 - ((val - 8.5)/3.8)*121 -->
-      <polyline fill="none" stroke="#b45309" stroke-width="2.4" points="
-        460,239.6
-        499,236.4
-        538,247.2
-        577,277.5
-        616,291.8
-        655,305.2
-        694,285.8
-        733,278.1
-        772,273.3
-      " />
+      <polyline fill="none" stroke="#b45309" stroke-width="2.4" points="460,239.6 499,236.4 538,247.2 577,277.5 616,291.8 655,305.2 694,285.8 733,278.1 772,273.3" />
+
+      <!-- Visible Circles -->
       <circle cx="460" cy="239.6" r="3.8" fill="#b45309" /><text x="460" y="231" font-size="9.5" text-anchor="middle" fill="#b45309">11.12</text>
+      <circle cx="499" cy="236.4" r="3.8" fill="#b45309" />
+      <circle cx="538" cy="247.2" r="3.8" fill="#b45309" />
+      <circle cx="577" cy="277.5" r="3.8" fill="#b45309" />
+      <circle cx="616" cy="291.8" r="3.8" fill="#b45309" />
       <circle cx="655" cy="305.2" r="3.8" fill="#b45309" /><text x="655" y="297" font-size="9.5" text-anchor="middle" fill="#b45309">9.06</text>
+      <circle cx="694" cy="285.8" r="3.8" fill="#b45309" />
+      <circle cx="733" cy="278.1" r="3.8" fill="#b45309" />
       <circle cx="772" cy="273.3" r="3.8" fill="#b45309" /><text x="772" y="265" font-size="9.5" text-anchor="middle" fill="#b45309">10.06</text>
 
       <!-- X-axis Year Labels -->
@@ -122,6 +108,60 @@
       <text x="616" y="348" font-size="10" text-anchor="middle" fill="#334155">2022</text>
       <text x="694" y="348" font-size="10" text-anchor="middle" fill="#334155">2024</text>
       <text x="772" y="348" font-size="10" text-anchor="middle" fill="#334155">2026*</text>
+
+      <!-- Transparent Interactive Hit Targets -->
+      <g id="interactive-points">
+        <!-- Top-Left: Spend -->
+        <circle cx="70" cy="122.3" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2018" data-val="$67.76B" />
+        <circle cx="108" cy="113.5" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2019" data-val="$73.20B" />
+        <circle cx="146" cy="105.9" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2020" data-val="$77.92B" />
+        <circle cx="184" cy="88.9" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2021" data-val="$88.46B" />
+        <circle cx="222" cy="69.7" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2022" data-val="$100.37B" />
+        <circle cx="260" cy="51.6" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2023" data-val="$111.61B" />
+        <circle cx="298" cy="56.0" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2024" data-val="$108.88B" />
+        <circle cx="336" cy="45.6" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2025" data-val="$115.33B" />
+        <circle cx="374" cy="50.1" r="12" fill="transparent" cursor="pointer" data-metric="Total SDUD Spend" data-year="2026*" data-val="$112.52B" />
+
+        <!-- Top-Right: Enrollment -->
+        <circle cx="460" cy="115.1" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2018" data-val="66.87M" />
+        <circle cx="499" cy="119.8" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2019" data-val="65.32M" />
+        <circle cx="538" cy="122.3" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2020" data-val="64.50M" />
+        <circle cx="577" cy="92.7" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2021" data-val="74.28M" />
+        <circle cx="616" cy="73.7" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2022" data-val="80.56M" />
+        <circle cx="655" cy="55.3" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2023" data-val="86.63M" />
+        <circle cx="694" cy="84.7" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2024" data-val="76.92M" />
+        <circle cx="733" cy="99.9" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2025" data-val="71.90M" />
+        <circle cx="772" cy="111.1" r="12" fill="transparent" cursor="pointer" data-metric="Medicaid Enrollment" data-year="2026*" data-val="68.22M" />
+
+        <!-- Bottom-Left: Spend per Enrollee -->
+        <circle cx="70" cy="303.2" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2018" data-val="$1,013.23" />
+        <circle cx="108" cy="290.2" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2019" data-val="$1,120.63" />
+        <circle cx="146" cy="279.6" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2020" data-val="$1,208.06" />
+        <circle cx="184" cy="281.7" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2021" data-val="$1,190.90" />
+        <circle cx="222" cy="275.0" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2022" data-val="$1,245.90" />
+        <circle cx="260" cy="270.0" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2023" data-val="$1,288.35" />
+        <circle cx="298" cy="254.6" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2024" data-val="$1,415.50" />
+        <circle cx="336" cy="231.7" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2025" data-val="$1,604.03" />
+        <circle cx="374" cy="226.2" r="12" fill="transparent" cursor="pointer" data-metric="Spend per Enrollee" data-year="2026*" data-val="$1,649.50" />
+
+        <!-- Bottom-Right: Rx per Enrollee -->
+        <circle cx="460" cy="239.6" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2018" data-val="11.12" />
+        <circle cx="499" cy="236.4" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2019" data-val="11.22" />
+        <circle cx="538" cy="247.2" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2020" data-val="10.88" />
+        <circle cx="577" cy="277.5" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2021" data-val="9.93" />
+        <circle cx="616" cy="291.8" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2022" data-val="9.48" />
+        <circle cx="655" cy="305.2" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2023" data-val="9.06" />
+        <circle cx="694" cy="285.8" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2024" data-val="9.67" />
+        <circle cx="733" cy="278.1" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2025" data-val="9.91" />
+        <circle cx="772" cy="273.3" r="12" fill="transparent" cursor="pointer" data-metric="Prescriptions / Enrollee" data-year="2026*" data-val="10.06" />
+      </g>
+
+      <!-- SVG Tooltip Overlay Group -->
+      <g id="tooltip" opacity="0" pointer-events="none" style="transition: opacity 0.15s ease;">
+        <rect id="tooltip-bg" x="0" y="0" width="130" height="42" rx="5" fill="#0f172a" opacity="0.9" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.25))" />
+        <text id="tooltip-title" x="0" y="0" font-size="10" font-weight="600" fill="#94a3b8">Metric</text>
+        <text id="tooltip-val" x="0" y="0" font-size="11.5" font-weight="700" fill="#ffffff">Value</text>
+      </g>
     </svg>
   </div>
 
@@ -129,3 +169,56 @@
     *2026 SDUD figures are annualized by doubling Q1–Q2 2026 totals; enrollment reflects Medicaid &amp; CHIP enrollment reporting.
   </p>
 </div>
+
+<script>
+  (function() {
+    const svg = document.getElementById('sdud-interactive-svg');
+    const tooltip = document.getElementById('tooltip');
+    const tooltipBg = document.getElementById('tooltip-bg');
+    const tooltipTitle = document.getElementById('tooltip-title');
+    const tooltipVal = document.getElementById('tooltip-val');
+    const points = document.querySelectorAll('#interactive-points circle');
+
+    points.forEach(pt => {
+      pt.addEventListener('mouseenter', (e) => {
+        const cx = parseFloat(pt.getAttribute('cx'));
+        const cy = parseFloat(pt.getAttribute('cy'));
+        const metric = pt.getAttribute('data-metric');
+        const year = pt.getAttribute('data-year');
+        const val = pt.getAttribute('data-val');
+
+        tooltipTitle.textContent = `${metric} (${year})`;
+        tooltipVal.textContent = val;
+
+        // Measure content width dynamically
+        const titleWidth = tooltipTitle.getComputedTextLength();
+        const valWidth = tooltipVal.getComputedTextLength();
+        const boxWidth = Math.max(titleWidth, valWidth) + 20;
+        const boxHeight = 40;
+
+        tooltipBg.setAttribute('width', boxWidth);
+
+        // Adjust coordinates to keep tooltip inside SVG viewbox
+        let tx = cx - boxWidth / 2;
+        let ty = cy - boxHeight - 10;
+
+        if (tx < 10) tx = 10;
+        if (tx + boxWidth > 810) tx = 810 - boxWidth;
+        if (ty < 10) ty = cy + 12; // Flip underneath if near the top edge
+
+        tooltipBg.setAttribute('x', tx);
+        tooltipBg.setAttribute('y', ty);
+        tooltipTitle.setAttribute('x', tx + 10);
+        tooltipTitle.setAttribute('y', ty + 16);
+        tooltipVal.setAttribute('x', tx + 10);
+        tooltipVal.setAttribute('y', ty + 32);
+
+        tooltip.setAttribute('opacity', '1');
+      });
+
+      pt.addEventListener('mouseleave', () => {
+        tooltip.setAttribute('opacity', '0');
+      });
+    });
+  })();
+</script>
