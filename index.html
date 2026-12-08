@@ -1,0 +1,131 @@
+<div style="font-family: inherit; max-width: 880px; margin: 24px auto; padding: 18px; border: 1px solid #e2e8f0; border-radius: 10px; background: #ffffff;">
+  <div style="margin-bottom: 12px;">
+    <h3 style="margin: 0 0 4px 0; font-size: 18px; color: #0f172a;">Medicaid SDUD Spend, Enrollment &amp; Per-Enrollee Trends (2018–2026 Annualized)</h3>
+    <p style="margin: 0; font-size: 13px; color: #475569;">
+      Total SDUD spend rose +66.04% from 2018 ($67.76B) to annualized 2026 ($112.52B), while spend per enrollee rose +62.80% ($1,013.23 to $1,649.50) across the pandemic surge and unwinding cycle.
+    </p>
+  </div>
+
+  <div style="width: 100%; overflow-x: auto;">
+    <svg viewBox="0 0 820 380" style="width: 100%; height: auto; display: block; min-width: 640px;">
+      <!-- Top-Left: Total Spend ($B) -->
+      <text x="52" y="20" font-size="11.5" font-weight="600" fill="#1e293b">Total SDUD Spend ($B)</text>
+      <line x1="52" y1="30" x2="395" y2="30" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="34" font-size="10" text-anchor="end" fill="#64748b">$120B</text>
+      <line x1="52" y1="82" x2="395" y2="82" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="86" font-size="10" text-anchor="end" fill="#64748b">$90B</text>
+      <line x1="52" y1="134" x2="395" y2="134" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="138" font-size="10" text-anchor="end" fill="#64748b">$60B</text>
+
+      <!-- Spend line: x = 70 + i*38, y = 151 - ((val - 50)/75)*121 -->
+      <polyline fill="none" stroke="#1d4ed8" stroke-width="2.4" points="
+        70,122.3
+        108,113.5
+        146,105.9
+        184,88.9
+        222,69.7
+        260,51.6
+        298,56.0
+        336,45.6
+        374,50.1
+      " />
+      <circle cx="70" cy="122.3" r="3.8" fill="#1d4ed8" /><text x="70" y="114" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$67.8B</text>
+      <circle cx="260" cy="51.6" r="3.8" fill="#1d4ed8" /><text x="260" y="43" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$111.6B</text>
+      <circle cx="336" cy="45.6" r="3.8" fill="#1d4ed8" /><text x="336" y="38" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$115.3B</text>
+      <circle cx="374" cy="50.1" r="3.8" fill="#1d4ed8" /><text x="374" y="63" font-size="9.5" text-anchor="middle" fill="#1d4ed8">$112.5B</text>
+
+      <!-- Top-Right: Enrollment (M) -->
+      <text x="442" y="20" font-size="11.5" font-weight="600" fill="#1e293b">Medicaid Enrollment (Millions)</text>
+      <line x1="442" y1="30" x2="795" y2="30" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="34" font-size="10" text-anchor="end" fill="#64748b">90M</text>
+      <line x1="442" y1="82" x2="795" y2="82" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="86" font-size="10" text-anchor="end" fill="#64748b">75M</text>
+      <line x1="442" y1="134" x2="795" y2="134" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="138" font-size="10" text-anchor="end" fill="#64748b">60M</text>
+
+      <!-- Enrollment line: x = 460 + i*39, y = 151 - ((val - 55)/40)*121 -->
+      <polyline fill="none" stroke="#0f766e" stroke-width="2.4" points="
+        460,115.1
+        499,119.8
+        538,122.3
+        577,92.7
+        616,73.7
+        655,55.3
+        694,84.7
+        733,99.9
+        772,111.1
+      " />
+      <circle cx="460" cy="115.1" r="3.8" fill="#0f766e" /><text x="460" y="107" font-size="9.5" text-anchor="middle" fill="#0f766e">66.9M</text>
+      <circle cx="655" cy="55.3" r="3.8" fill="#0f766e" /><text x="655" y="47" font-size="9.5" text-anchor="middle" fill="#0f766e">86.6M</text>
+      <circle cx="772" cy="111.1" r="3.8" fill="#0f766e" /><text x="772" y="103" font-size="9.5" text-anchor="middle" fill="#0f766e">68.2M</text>
+
+      <!-- Bottom-Left: Spend per Enrollee ($) -->
+      <text x="52" y="192" font-size="11.5" font-weight="600" fill="#1e293b">Annual Spend per Enrollee ($)</text>
+      <line x1="52" y1="202" x2="395" y2="202" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="206" font-size="10" text-anchor="end" fill="#64748b">$1,800</text>
+      <line x1="52" y1="254" x2="395" y2="254" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="258" font-size="10" text-anchor="end" fill="#64748b">$1,350</text>
+      <line x1="52" y1="306" x2="395" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="46" y="310" font-size="10" text-anchor="end" fill="#64748b">$900</text>
+
+      <!-- Spend/Enrollee line: y = 323 - ((val - 850)/1000)*121 -->
+      <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="
+        70,303.2
+        108,290.2
+        146,279.6
+        184,281.7
+        222,275.0
+        260,270.0
+        298,254.6
+        336,231.7
+        374,226.2
+      " />
+      <circle cx="70" cy="303.2" r="3.8" fill="#7c3aed" /><text x="70" y="295" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,013</text>
+      <circle cx="260" cy="270.0" r="3.8" fill="#7c3aed" /><text x="260" y="262" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,288</text>
+      <circle cx="336" cy="231.7" r="3.8" fill="#7c3aed" /><text x="336" y="223" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,604</text>
+      <circle cx="374" cy="226.2" r="3.8" fill="#7c3aed" /><text x="374" y="218" font-size="9.5" text-anchor="middle" fill="#7c3aed">$1,650</text>
+
+      <!-- Bottom-Right: Rx per Enrollee -->
+      <text x="442" y="192" font-size="11.5" font-weight="600" fill="#1e293b">Annual Prescriptions per Enrollee</text>
+      <line x1="442" y1="202" x2="795" y2="202" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="206" font-size="10" text-anchor="end" fill="#64748b">12.0</text>
+      <line x1="442" y1="254" x2="795" y2="254" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="258" font-size="10" text-anchor="end" fill="#64748b">10.5</text>
+      <line x1="442" y1="306" x2="795" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3" />
+      <text x="436" y="310" font-size="10" text-anchor="end" fill="#64748b">9.0</text>
+
+      <!-- Rx/Enrollee line: y = 323 - ((val - 8.5)/3.8)*121 -->
+      <polyline fill="none" stroke="#b45309" stroke-width="2.4" points="
+        460,239.6
+        499,236.4
+        538,247.2
+        577,277.5
+        616,291.8
+        655,305.2
+        694,285.8
+        733,278.1
+        772,273.3
+      " />
+      <circle cx="460" cy="239.6" r="3.8" fill="#b45309" /><text x="460" y="231" font-size="9.5" text-anchor="middle" fill="#b45309">11.12</text>
+      <circle cx="655" cy="305.2" r="3.8" fill="#b45309" /><text x="655" y="297" font-size="9.5" text-anchor="middle" fill="#b45309">9.06</text>
+      <circle cx="772" cy="273.3" r="3.8" fill="#b45309" /><text x="772" y="265" font-size="9.5" text-anchor="middle" fill="#b45309">10.06</text>
+
+      <!-- X-axis Year Labels -->
+      <text x="70" y="348" font-size="10" text-anchor="middle" fill="#334155">2018</text>
+      <text x="146" y="348" font-size="10" text-anchor="middle" fill="#334155">2020</text>
+      <text x="222" y="348" font-size="10" text-anchor="middle" fill="#334155">2022</text>
+      <text x="298" y="348" font-size="10" text-anchor="middle" fill="#334155">2024</text>
+      <text x="374" y="348" font-size="10" text-anchor="middle" fill="#334155">2026*</text>
+
+      <text x="460" y="348" font-size="10" text-anchor="middle" fill="#334155">2018</text>
+      <text x="538" y="348" font-size="10" text-anchor="middle" fill="#334155">2020</text>
+      <text x="616" y="348" font-size="10" text-anchor="middle" fill="#334155">2022</text>
+      <text x="694" y="348" font-size="10" text-anchor="middle" fill="#334155">2024</text>
+      <text x="772" y="348" font-size="10" text-anchor="middle" fill="#334155">2026*</text>
+    </svg>
+  </div>
+
+  <p style="margin: 8px 0 0 0; font-size: 12px; color: #64748b;">
+    *2026 SDUD figures are annualized by doubling Q1–Q2 2026 totals; enrollment reflects Medicaid &amp; CHIP enrollment reporting.
+  </p>
+</div>
